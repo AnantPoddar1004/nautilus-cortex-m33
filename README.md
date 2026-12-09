@@ -205,6 +205,12 @@ u-boot> boot
 
 These commands will be saved to `./setup/arm64/flash.img` so U-Boot will automatically boot Nautilus from then on.
 
+## Our ARM32 port
+
+We worked on bringing Nautilus to 32-bit ARM under the supervision of Professor Peter Dinda. Starting with [Kevin Hayes’s ARM32 skeleton](https://github.com/VihaanShah26/nautilus/commit/dc735423c), we worked on early boot, stack setup, atomic operations, and the build and linker changes needed to test the port in QEMU.
+
+We carried out this research together as a team of three: Anant Poddar, Vihaan Shah, and Aanand Patel. This branch reproduces our [original integration history](https://github.com/VihaanShah26/nautilus/commits/b6d7c29e034381b77cc9ea3a70be83ef8c5caebe/) with shared authorship recorded on each of our 26 commits.
+
 ## Resources
 
 You can find publications related to Nautilus and HRTs/HVMs at
