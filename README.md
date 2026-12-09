@@ -26,7 +26,7 @@ The next useful experiment is a reproducible QEMU boot trace. Check the board me
 We carried out this research at Northwestern University under Professor Peter Dinda’s supervision.
 
 * **Paper** — Vihaan Shah, Anant Poddar, Aanand Patel and Rachana Aluri, [*Porting the Nautilus Kernel to the ARM Cortex-M33 Architecture*](Porting_Nautilus_to_32_bit_ARM.pdf).
-* **Port implementation** — Anant Poddar, Vihaan Shah and Aanand Patel. We developed the port together. This fork lists Anant as the Git author for the team’s work. For the original author records, see our [26 original commits](https://github.com/VihaanShah26/nautilus/commits/b6d7c29e034381b77cc9ea3a70be83ef8c5caebe/).
+* **Port implementation** — Anant Poddar, Vihaan Shah and Aanand Patel developed the Cortex-M33 port together.
 * **Underlying kernel** — Credit for Nautilus belongs to its creators, including Kyle C. Hale and Peter A. Dinda, the HExSA Lab and the wider Nautilus contributor community. We thank Kevin Hayes for the ARM32 starting point.
 
 See the [upstream documentation and acknowledgments](UPSTREAM.md) and [original license](LICENSE.txt). The upstream build instructions cover other platforms and predate this port.
